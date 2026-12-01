@@ -91,10 +91,27 @@ O projeto foi desenvolvido com o objetivo de praticar e demonstrar habilidades  
 ### Tecnologias utilizadas
 Foi utilizado css e html
 
+### Recursos aplicados
+#### Gradiente:
+foi utilizado em hero, projetos, e rodapé
 
-Identificação do projeto e nome do estudante.
-Objetivo do portfólio e público que pretende alcançar.
-Tecnologias utilizadas: HTML e CSS.
- Recursos aplicados e onde foram utilizados: gradiente, Columns, Animation, Transition, Border Image, Font Face e Paged Media.
- Links dos perfis e projetos apresentados, quando aplicável.
- Breve justificativa das principais escolhas visuais.
+#### Columns
+foi utilizado em projetos e sobre mim
+
+#### Animation
+foi utilizado em hero
+
+#### Transition
+foi utilizado no hero
+
+#### Border Image
+foi utilizado em Projetos
+
+#### Font Face
+foi utilizado durante todo o projeto
+
+#### Paged Media
+foi utilizado no footer
+
+### Escolhas visuais
+O tema principal foi a tecnologia, algo que me interessa, então fontes, cores e animações foram basiadas no que me remete à tecnologia
