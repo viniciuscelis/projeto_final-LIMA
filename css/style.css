@@ -1,0 +1,404 @@
+/* Carrega a fonte local da pasta fonts */
+@font-face {
+    font-family: "Oswald";
+    src: url("../fonts/Oswald/Oswald-VariableFont_wght.ttf") format("truetype");
+    font-weight: 200 700;
+}
+
+/* Remove margens padrão e ativa rolagem suave */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+/* Estilo geral da página, textos e títulos */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(60, 60, 60);
+    background-color: #f7f9fb;
+    line-height: 1.6;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+h1, h2, h3 {
+    font-family: "Oswald", sans-serif;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #011638;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    background-color: #256EFF;
+    margin: 8px auto 0;
+}
+
+/* Centraliza e alinha o conteúdo das seções */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 56px 24px;
+}
+
+.barra-flex {
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Barra do topo fixa e links do menu com barra animada no hover */
+header {
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #C5D9E2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #011638;
+}
+
+nav > ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: #3C3C3C;
+    font-weight: 500;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: #256EFF;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Animação que faz surgir a listra do banner inicial */
+@keyframes surgirLista {
+    from { width: 0; opacity: 0; }
+    to { width: 140px; opacity: 1; }
+}
+
+/* Banner inicial com degradê e leve subida ao passar o mouse */
+#hero {
+    max-width: 1100px;
+    margin: 24px auto 0;
+    padding: 80px 24px;
+    border-radius: 12px;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(135deg, #011638 0%, #256EFF 100%);
+    box-shadow: 0 10px 28px rgba(1, 22, 56, 0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#hero:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 34px rgba(37, 110, 255, 0.3);
+}
+
+#hero h1 {
+    font-size: 2.8rem;
+    text-transform: uppercase;
+}
+
+.divisor-hero {
+    height: 3px;
+    background-color: #FFFD82;
+    margin: 16px auto;
+    animation: surgirLista 1s ease-out forwards;
+}
+
+#hero p {
+    font-size: 1.15rem;
+    color: #C5D9E2;
+    margin-bottom: 24px;
+}
+
+/* Visual arredondado compartilhado pelos botões e links externos */
+.btn-chamada,
+.btn-imprimir,
+a[target="_blank"] {
+    display: inline-block;
+    padding: 8px 22px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-chamada {
+    background-color: #FFFD82;
+    color: #011638;
+}
+
+.btn-chamada:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+a[target="_blank"] {
+    background-color: #ffffff;
+    color: #256EFF;
+    border: 1.5px solid currentColor;
+}
+
+a[target="_blank"]:hover {
+    background-color: #256EFF;
+    color: #ffffff;
+}
+
+/* Seções brancas e divisão em duas colunas (Sobre mim e Projetos) */
+#sobre,
+#habilidades {
+    background-color: #ffffff;
+}
+
+#sobre {
+    margin-top: 28px;
+}
+
+.texto-sobre,
+.lista-projetos {
+    column-count: 2;
+    column-gap: 32px;
+}
+
+.texto-sobre {
+    column-rule: 1px solid #C5D9E2;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+/* Fundo em degradê dos projetos e cards com borda em gradiente */
+#projetos {
+    background: linear-gradient(180deg, #C5D9E2 0%, #256EFF 100%);
+}
+
+.card {
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(60, 60, 60, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+#projetos .card {
+    break-inside: avoid;
+    margin-bottom: 24px;
+    border: 3px solid transparent;
+    border-image: linear-gradient(90deg, #011638, #256EFF, #FFFD82) 1;
+}
+
+#projetos .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(1, 22, 56, 0.28);
+}
+
+#projetos .card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border-bottom: 1px solid #C5D9E2;
+}
+
+.card-corpo {
+    padding: 22px;
+}
+
+.card-corpo h3 {
+    font-size: 1.3rem;
+    color: rgb(1, 22, 56);
+    margin-bottom: 8px;
+}
+
+.tecnologias {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #256EFF;
+    margin-bottom: 14px;
+}
+
+/* Grade de cards e efeitos de movimento 2D em Habilidades e Interesses */
+.grade-cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.grade-cards .card {
+    padding: 26px 18px;
+    text-align: center;
+    border-radius: 8px;
+    font-family: "Oswald", sans-serif;
+    font-size: 1.15rem;
+    border-top: 3px solid #256EFF;
+}
+
+#habilidades .card:hover {
+    border-top-color: #011638;
+    color: #256EFF;
+    transform: translate(0, -6px) scale(1.04);
+}
+
+#interesses .card:hover {
+    border-top-color: #011638;
+    background-color: #FFFD82;
+    color: #011638;
+    transform: rotate(-2deg) scale(1.04) translate(0, -4px);
+}
+
+/* Seção de contato com camadas de fundo combinadas */
+#contatos {
+    text-align: center;
+    background-image:
+        radial-gradient(circle at 85% 20%, rgba(37, 110, 255, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(255, 253, 130, 0.4) 0%, transparent 45%),
+        linear-gradient(180deg, #ffffff 0%, #C5D9E2 100%);
+    border-top: 1px solid #C5D9E2;
+}
+
+/* Rodapé com degradê e botão de imprimir */
+footer {
+    color: #ffffff;
+    background: linear-gradient(90deg, #011638 0%, #256EFF 100%);
+}
+
+footer p {
+    margin: 0;
+    color: #C5D9E2;
+}
+
+.btn-imprimir {
+    background-color: transparent;
+    color: #FFFD82;
+    border: 1.5px solid #FFFD82;
+}
+
+.btn-imprimir:hover {
+    background-color: #FFFD82;
+    color: #011638;
+}
+
+/* Ajuste para telas menores (celular) */
+@media (max-width: 768px) {
+    .texto-sobre,
+    .lista-projetos {
+        column-count: 1;
+    }
+
+    #hero {
+        margin: 16px;
+        padding: 52px 20px;
+    }
+}
+
+/* Limpa cores, animações e menus na hora de imprimir */
+@page {
+    size: A4;
+    margin: 1.5cm;
+}
+
+@media print {
+    header,
+    .btn-chamada,
+    .btn-imprimir {
+        display: none !important;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+        color: #000000 !important;
+    }
+
+    body {
+        background: #ffffff !important;
+    }
+
+    .container,
+    #hero {
+        padding: 10px 0;
+        margin: 0 0 12px;
+    }
+
+    #hero,
+    .card,
+    footer {
+        border: 1px solid #3C3C3C !important;
+        border-image: none !important;
+    }
+
+    .divisor-hero {
+        width: 100px;
+        background: #000000 !important;
+    }
+
+    #projetos .card img {
+        max-height: 130px;
+    }
+
+    a[target="_blank"] {
+        border: none !important;
+        padding: 0;
+        text-decoration: underline;
+    }
+
+    a[target="_blank"]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.85rem;
+    }
+}

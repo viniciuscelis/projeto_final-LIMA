@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Vinicius de Celis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container barra-flex">
+            <span class="logo">VINICIUS DE CELIS</span>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#interesses">Interesses</a></li>
+                    <li><a href="#contatos">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Vinicius de Celis</h1>
+            <div class="divisor-hero"></div>
+            <p>Estudante de Desenvolvimento de Sistemas</p>
+            <a href="#projetos" class="btn-chamada">Ver projetos</a>
+        </section>
+
+        <section id="sobre">
+            <div class="container">
+                <h2>Sobre mim</h2>
+                <div class="texto-sobre">
+                    <p>Sou Vinicius de Celis, estudante de Desenvolvimento de Sistemas e fã de video games.</p>
+                    <p>Busco seguir carreira criando aplicações web, APIs e bancos de dados organizados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <div class="container">
+                <h2>Projetos</h2>
+                <div class="lista-projetos">
+                    <article class="card">
+                        <img src="images/image01.png" alt="Página inicial do sistema de padaria">
+                        <div class="card-corpo">
+                            <h3>Sistema de Padaria</h3>
+                            <p>Gestão de padaria criada para Back-end, Banco de Dados e Linguagem de Marcação.</p>
+                            <span class="tecnologias">PHP • HTML • PostgreSQL</span>
+                            <a href="https://github.com/viniciuscelis/projeto_integrador.git" target="_blank">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/image02.png" alt="Repositório da API de biblioteca">
+                        <div class="card-corpo">
+                            <h3>API de Biblioteca</h3>
+                            <p>API para controle de livros em banco não relacional para Banco de Dados.</p>
+                            <span class="tecnologias">Node.js • NoSQL</span>
+                            <a href="https://github.com/viniciuscelis/api-biblioteca-bancoDeDados-atividade11.git" target="_blank">GitHub</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <div class="container">
+                <h2>Habilidades</h2>
+                <ul class="grade-cards">
+                    <li class="card">PHP</li>
+                    <li class="card">HTML e CSS</li>
+                    <li class="card">PostgreSQL</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="interesses">
+            <div class="container">
+                <h2>Interesses</h2>
+                <ul class="grade-cards">
+                    <li class="card">Video Games</li>
+                    <li class="card">Música</li>
+                    <li class="card">Filmes e Séries</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contatos">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Acesse meu perfil e repositórios:</p>
+                <a href="https://github.com/viniciuscelis" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container barra-flex">
+            <p>Vinicius de Celis - 2026 | LIMA</p>
+            <button type="button" class="btn-imprimir" onclick="window.print()">Imprimir</button>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener("click", e => {
+                const alvo = document.querySelector(link.getAttribute("href"));
+                if (!alvo) return;
+                e.preventDefault();
+                const inicio = window.scrollY;
+                const distancia = alvo.getBoundingClientRect().top - document.querySelector("header").offsetHeight - 12;
+                let t0 = null;
+                function rolar(t) {
+                    if (!t0) t0 = t;
+                    const p = Math.min((t - t0) / 650, 1);
+                    const suave = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+                    window.scrollTo(0, inicio + distancia * suave);
+                    if (p < 1) requestAnimationFrame(rolar);
+                }
+                requestAnimationFrame(rolar);
+            });
+        });
+    </script>
+</body>
+</html>
