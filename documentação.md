@@ -1,4 +1,4 @@
-# Documentação para projeto de LIMA - portifólio pessoal
+# Documentação para projeto de LIMA - portfólio pessoal
 ## Critérios
 ### Conteúdo do Site (index.html)
 > Use tags semânticas ("<header>", "<nav>", "<main>", "<section>", "<footer>") e inclua obrigatoriamente estas seções e elementos:
@@ -76,42 +76,48 @@ Criar regras com @media print e @page (tamanho/margens), ocultando menus, botõe
 ### Paleta de Cores:
 > Códigos hex:
 
-#256EFF
-#011638
-#FFFD82
-#C5D9E2
-#3C3C3C
+- `#256EFF`
+- `#011638`
+- `#FFFD82`
+- `#C5D9E2`
+- `#3C3C3C`
 
 ### Identificação
-Projeto da matéria de LIMA, desenvolvido por Vinicius de Celis
+Projeto da matéria de LIMA, desenvolvido por Vinicius de Celis.
 
 ### Objetivo
-O projeto foi desenvolvido com o objetivo de praticar e demonstrar habilidades  no css e hmtl
+O projeto foi desenvolvido com o objetivo de praticar e demonstrar habilidades em CSS e HTML, voltado para professores, estudantes e recrutadores da área de tecnologia.
 
 ### Tecnologias utilizadas
-Foi utilizado css e html
+Foram utilizados HTML e CSS (com JavaScript pontual para impressão e rolagem suave).
 
 ### Recursos aplicados
 #### Gradiente:
-foi utilizado em hero, projetos, e rodapé
+Foi utilizado em hero, projetos e rodapé.
 
-#### Columns
-foi utilizado em projetos e sobre mim
+#### Columns:
+Foi utilizado em projetos e sobre mim.
 
-#### Animation
-foi utilizado em hero
+#### Animation:
+Foi utilizado em hero (listra divisória).
 
-#### Transition
-foi utilizado no hero
+#### Transition:
+Foi utilizado no menu, hero, botões e cards.
 
-#### Border Image
-foi utilizado em Projetos
+#### Border Image:
+Foi utilizado nos cards de projetos.
 
-#### Font Face
-foi utilizado durante todo o projeto
+#### Font Face:
+Foi utilizado nos títulos, logo e cards com a fonte local Oswald.
 
-#### Paged Media
-foi utilizado no footer
+#### Paged Media:
+Botão de impressão no rodapé e regras `@page` e `@media print` aplicadas na página toda.
+
+### Links
+- Portfólio publicado: https://viniciuscelis.github.io/projeto_final-LIMA/
+- GitHub: https://github.com/viniciuscelis
+- Sistema de Padaria: https://github.com/viniciuscelis/projeto_integrador.git
+- API de Biblioteca: https://github.com/viniciuscelis/api-biblioteca-bancoDeDados-atividade11.git
 
 ### Escolhas visuais
-O tema principal foi a tecnologia, algo que me interessa, então fontes, cores e animações foram basiadas no que me remete à tecnologia
+O tema principal foi a tecnologia, algo que me interessa, então fontes, cores e animações foram baseadas no que me remete à tecnologia.
